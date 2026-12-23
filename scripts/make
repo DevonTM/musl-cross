@@ -5,6 +5,7 @@ set -e
 TARGET=$1
 
 # packages
+sudo apt-mark hold firefox
 sudo apt-get update
 sudo apt-get upgrade -y
 sudo apt-get install -y --no-install-recommends \
