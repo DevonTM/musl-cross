@@ -42,7 +42,7 @@ git reset --hard HEAD
 git clean -fd
 for i in ../targets/${TARGET}/*; do
     if [[ $i == *.patch ]]; then
-        patch -Np1 -i $i
+        patch -Np1 -i "$i"
     fi
 done
 popd
